@@ -25,6 +25,6 @@ setup(name              = 'Adafruit_CharLCD',
       license           = 'MIT',
 	  classifiers       = classifiers,
       url               = 'https://github.com/adafruit/Adafruit_Python_CharLCD/',
-      dependency_links  = ['https://github.com/pimylifeup/Adafruit_Python_GPIO/tarball/master#egg=Adafruit-GPIO-0.4.0'],
-      install_requires  = ['Adafruit-GPIO>=0.4.0'],
+      # pip ignores dependency_links, so name the fork here or it installs the PyPI version.
+      install_requires  = ['Adafruit-GPIO @ https://github.com/pimylifeup/Adafruit_Python_GPIO/archive/refs/heads/master.zip'],
       packages          = find_packages())
